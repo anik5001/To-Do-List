@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>like btn update</title>
+  <link rel="stylesheet" href="Like/style.css">
+</head>
+
+<body>
+  <a href="./index1.html" target="_blank"> To-Do-List</a>
+
+
+  <button id="btn-like"><span id="number">0</span> Like</button>
+
+
+
+
+  <script>
+
+    document.getElementById('btn-like')
+      .addEventListener('click', function () {
+        console.log('like ok')
+        const number = document.getElementById('number');
+        // console.log(number.innerText)
+        let number1 = parseInt(number.innerText);
+
+        number1++
+        number.innerText = number1;
+        console.log(number1)
+
+      })
+  </script>
+</body>
+
+</html>

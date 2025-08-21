@@ -1,0 +1,48 @@
+header {
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+  justify-content: center;
+  align-items: center;
+}
+div {
+  text-align: center;
+  background-color: rgb(236, 53, 21);
+  padding: 20px;
+  /* width: 500px; */
+  width: 1140px;
+}
+#order-list {
+  background-color: rgb(197, 176, 176);
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+  /* align-items: center; */
+  width: 500px;
+
+  /* padding: 10px; */
+}
+li {
+  /* text-align: center; */
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 10px;
+  /* background-color: rgb(180, 197, 197); */
+  padding: 20px;
+  margin: 10px;
+  border-radius: 10px;
+}
+.to-do-title {
+  line-height: 10px;
+  color: white;
+}
+.input-text {
+  width: 300px;
+  height: 30px;
+  font-size: medium;
+  color: brown;
+}
+#btn-add {
+  width: 100px;
+  height: 35px;
+}

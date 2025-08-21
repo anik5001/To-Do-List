@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do List</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+  <a href="index.html " target="_blank">Like</a>
+  <header id="header-section">
+    <div>
+      <h1 class="to-do-title">My To Do List</h1>
+      <input type="text" placeholder="Title" class="input-text" id="input-text">
+      <button id="btn-add">Add</button>
+    </div>
+
+    <ol id="order-list">
+
+    </ol>
+
+
+
+
+  </header>
+
+  <script>
+    let i = 0;
+    document.getElementById('btn-add')
+      .addEventListener('click', function () {
+        // console.log('btn click')
+        // get text
+        const inputText = document.getElementById('input-text');
+        const text = inputText.value;
+        // console.log(text)
+        // create element
+        // const olList = document.createElement('ol');
+        // olList.classList.add('ol-list');
+
+        // olList.style.fontSize = '30px';
+
+        const liItem = document.createElement('li');
+        // let i = 0;
+
+        if (i % 2 === 0) {
+          liItem.style.backgroundColor = 'green';
+
+          i++;
+        }
+        else {
+          liItem.style.backgroundColor = 'red'; i++;
+        }
+
+        // olList.value;
+        // console.log(olList)
+        // const toDoListItem = document.createElement('p');
+        liItem.innerText = text;
+        liItem.style.textAlign = 'center'
+        // remove
+
+        // olList.addEventListener('click', function (event) {
+        //   // console.log('click');
+        //   toDoListItem.remove()
+        // })
+
+        // console.log(toDoListItem)
+
+        // parent node call
+
+        // const headerSection = document.getElementById('header-section');
+        const olList = document.getElementById('order-list');
+
+
+        // set 
+
+        olList.appendChild(liItem);
+        inputText.value = '';
+
+        //      remove Element
+        // console.log(headerSection)
+        // headerSection.addEventListener('click', function (event) {
+        //   // console.log("click")
+        //   liItem.removeChild(event.target)
+
+        // })
+
+      })
+    let j = 0;
+    const orderList = document.getElementById('order-list');
+    orderList.addEventListener('click', function (event) {
+      orderList.removeChild(event.target)
+      j++;
+      console.log(j)
+    })
+
+
+
+  </script>
+</body>
+
+</html>
